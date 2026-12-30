@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798609916080,
+      "tag": "0000_create_online_auction_rooms",
+      "breakpoints": true
+    }
+  ]
+}
